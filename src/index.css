@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #090e1a;
+  --bg-panel: #111827;
+  --bg-elevated: #172033;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  /* CVD-validated 5-slot dark palette (validate_palette.js --mode dark PASS 5/5) */
+  --c-sky: #0284c7;
+  --c-amber: #c27803;
+  --c-teal: #0d9488;
+  --c-crimson: #f43f5e;
+  --c-violet: #a855f7;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-canvas);
+  color: #f1f5f9;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+.font-mono-data {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom subtle scrollbars for dense tactical tables */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1120;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

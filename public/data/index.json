@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedNote": "Aggregated tactical statistics built offline from GRID Esports Telemetry + 3D Ability Spatial Supplements (zero raw event feeds).",
+  "summary": {
+    "seriesProcessed": 329,
+    "validMaps": 13,
+    "teamsIndexed": 27,
+    "totalAbilityCasts": 369018,
+    "totalOperatorRounds": 3899
+  },
+  "calibratedThrowDistances": {
+    "aftershock": {
+      "medianCm": 2000.9,
+      "nSamples": 364,
+      "source": "empirical_damage_fit"
+    },
+    "blast-pack": {
+      "medianCm": 1192.3,
+      "nSamples": 27,
+      "source": "empirical_damage_fit"
+    },
+    "boom-bot": {
+      "medianCm": 1216.1,
+      "nSamples": 69,
+      "source": "empirical_damage_fit"
+    },
+    "frag-ment": {
+      "medianCm": 1890.9,
+      "nSamples": 642,
+      "source": "empirical_damage_fit"
+    },
+    "guided-salvo": {
+      "medianCm": 2116.6,
+      "nSamples": 1202,
+      "source": "empirical_damage_fit"
+    },
+    "hot-hands": {
+      "medianCm": 1985.0,
+      "nSamples": 10278,
+      "source": "empirical_damage_fit"
+    },
+    "incendiary": {
+      "medianCm": 1967.2,
+      "nSamples": 6574,
+      "source": "empirical_damage_fit"
+    },
+    "mosh-pit": {
+      "medianCm": 2041.8,
+      "nSamples": 1514,
+      "source": "empirical_damage_fit"
+    },
+    "nanoswarm": {
+      "medianCm": 2111.7,
+      "nSamples": 8114,
+      "source": "empirical_damage_fit"
+    },
+    "paint-shells": {
+      "medianCm": 2216.1,
+      "nSamples": 2846,
+      "source": "empirical_damage_fit"
+    },
+    "razorvine": {
+      "medianCm": 2209.7,
+      "nSamples": 695,
+      "source": "empirical_damage_fit"
+    },
+    "shock-bolt": {
+      "medianCm": 2006.6,
+      "nSamples": 2262,
+      "source": "empirical_damage_fit"
+    },
+    "snake-bite": {
+      "medianCm": 2004.0,
+      "nSamples": 20897,
+      "source": "empirical_damage_fit"
+    },
+    "trailblazer": {
+      "medianCm": 1268.3,
+      "nSamples": 36,
+      "source": "empirical_damage_fit"
+    }
+  },
+  "teams": [
+    {
+      "teamId": "79",
+      "name": "Cloud9",
+      "circuit": "VCT Americas",
+      "isCloud9": true,
+      "gamesPlayed": 45,
+      "roundsPlayed": 962,
+      "totalCasts": 14991,
+      "operatorRounds": 102,
+      "avgPlaceablePredictability": 25.7,
+      "maps": [
+        "lotus",
+        "haven",
+        "pearl",
+        "icebox",
+        "fracture",
+        "ascent",
+        "corrode",
+        "abyss",
+        "bind",
+        "split"
+      ]
+    },
+    {
+      "teamId": "3429",
+      "name": "Cloud9 GC",
+      "circuit": "Game Changers NA",
+      "isCloud9": true,
+      "gamesPlayed": 21,
+      "roundsPlayed": 442,
+      "totalCasts": 5900,
+      "operatorRounds": 78,
+      "avgPlaceablePredictability": 24.7,
+      "maps": [
+        "lotus",
+        "haven",
+        "summit",
+        "pearl",
+        "split",
+        "sunset",
+        "abyss",
+        "ascent"
+      ]
+    },
+    {
+      "teamId": "1079",
+      "name": "Sentinels",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 73,
+      "roundsPlayed": 1520,
+      "totalCasts": 24530,
+      "operatorRounds": 101,
+      "avgPlaceablePredictability": 31.5,
+      "maps": [
+        "lotus",
+        "split",
+        "pearl",
+        "haven",
+        "sunset",
+        "icebox",
+        "ascent",
+        "corrode",
+        "abyss",
+        "bind",
+        "fracture"
+      ]
+    },
+    {
+      "teamId": "96",
+      "name": "G2 Esports",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 72,
+      "roundsPlayed": 1534,
+      "totalCasts": 26443,
+      "operatorRounds": 284,
+      "avgPlaceablePredictability": 22.7,
+      "maps": [
+        "lotus",
+        "haven",
+        "ascent",
+        "pearl",
+        "split",
+        "icebox",
+        "corrode",
+        "abyss",
+        "fracture",
+        "sunset",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "81",
+      "name": "MIBR (1)",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 55,
+      "roundsPlayed": 1189,
+      "totalCasts": 17685,
+      "operatorRounds": 246,
+      "avgPlaceablePredictability": 27.1,
+      "maps": [
+        "lotus",
+        "split",
+        "icebox",
+        "haven",
+        "pearl",
+        "bind",
+        "abyss",
+        "ascent",
+        "sunset",
+        "corrode"
+      ]
+    },
+    {
+      "teamId": "97",
+      "name": "NRG",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 49,
+      "roundsPlayed": 1026,
+      "totalCasts": 16141,
+      "operatorRounds": 134,
+      "avgPlaceablePredictability": 22.3,
+      "maps": [
+        "lotus",
+        "haven",
+        "bind",
+        "fracture",
+        "icebox",
+        "sunset",
+        "corrode",
+        "pearl",
+        "ascent",
+        "abyss"
+      ]
+    },
+    {
+      "teamId": "337",
+      "name": "100 Thieves",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 45,
+      "roundsPlayed": 951,
+      "totalCasts": 13443,
+      "operatorRounds": 96,
+      "avgPlaceablePredictability": 29.3,
+      "maps": [
+        "bind",
+        "haven",
+        "icebox",
+        "split",
+        "lotus",
+        "pearl",
+        "sunset",
+        "fracture",
+        "corrode",
+        "ascent"
+      ]
+    },
+    {
+      "teamId": "48457",
+      "name": "KR\u00dc Esports",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 45,
+      "roundsPlayed": 903,
+      "totalCasts": 14530,
+      "operatorRounds": 88,
+      "avgPlaceablePredictability": 23.5,
+      "maps": [
+        "haven",
+        "bind",
+        "lotus",
+        "icebox",
+        "split",
+        "ascent",
+        "abyss",
+        "fracture",
+        "pearl",
+        "corrode",
+        "sunset"
+      ]
+    },
+    {
+      "teamId": "1611",
+      "name": "Leviat\u00e1n Esports",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 40,
+      "roundsPlayed": 842,
+      "totalCasts": 12134,
+      "operatorRounds": 112,
+      "avgPlaceablePredictability": 25.0,
+      "maps": [
+        "haven",
+        "lotus",
+        "icebox",
+        "ascent",
+        "split",
+        "pearl",
+        "fracture",
+        "sunset",
+        "bind",
+        "corrode"
+      ]
+    },
+    {
+      "teamId": "281",
+      "name": "Evil Geniuses",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 38,
+      "roundsPlayed": 818,
+      "totalCasts": 13294,
+      "operatorRounds": 138,
+      "avgPlaceablePredictability": 27.9,
+      "maps": [
+        "lotus",
+        "pearl",
+        "haven",
+        "split",
+        "corrode",
+        "fracture",
+        "ascent",
+        "abyss",
+        "icebox",
+        "sunset",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "3412",
+      "name": "LOUD (1)",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 36,
+      "roundsPlayed": 787,
+      "totalCasts": 12298,
+      "operatorRounds": 127,
+      "avgPlaceablePredictability": 23.2,
+      "maps": [
+        "split",
+        "haven",
+        "lotus",
+        "pearl",
+        "bind",
+        "icebox",
+        "ascent",
+        "sunset",
+        "fracture",
+        "corrode"
+      ]
+    },
+    {
+      "teamId": "99",
+      "name": "FURIA",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 29,
+      "roundsPlayed": 551,
+      "totalCasts": 7737,
+      "operatorRounds": 50,
+      "avgPlaceablePredictability": 23.3,
+      "maps": [
+        "ascent",
+        "lotus",
+        "haven",
+        "pearl",
+        "corrode",
+        "split",
+        "fracture",
+        "icebox",
+        "sunset",
+        "abyss",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "53367",
+      "name": "2GAME eSports",
+      "circuit": "VCT Americas",
+      "isCloud9": false,
+      "gamesPlayed": 28,
+      "roundsPlayed": 555,
+      "totalCasts": 8728,
+      "operatorRounds": 60,
+      "avgPlaceablePredictability": 28.3,
+      "maps": [
+        "lotus",
+        "haven",
+        "ascent",
+        "pearl",
+        "sunset",
+        "icebox",
+        "abyss",
+        "split",
+        "corrode",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "3612",
+      "name": "Ghost Gaming",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 75,
+      "roundsPlayed": 1589,
+      "totalCasts": 22451,
+      "operatorRounds": 162,
+      "avgPlaceablePredictability": 23.9,
+      "maps": [
+        "haven",
+        "lotus",
+        "ascent",
+        "sunset",
+        "pearl",
+        "split",
+        "icebox",
+        "bind",
+        "corrode",
+        "abyss",
+        "breeze",
+        "fracture"
+      ]
+    },
+    {
+      "teamId": "55258",
+      "name": "Wadadaa",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 71,
+      "roundsPlayed": 1378,
+      "totalCasts": 20260,
+      "operatorRounds": 563,
+      "avgPlaceablePredictability": 29.2,
+      "maps": [
+        "lotus",
+        "ascent",
+        "sunset",
+        "haven",
+        "split",
+        "bind",
+        "pearl",
+        "corrode",
+        "breeze",
+        "fracture",
+        "icebox",
+        "abyss"
+      ]
+    },
+    {
+      "teamId": "52324",
+      "name": "FlyQuest Red",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 63,
+      "roundsPlayed": 1319,
+      "totalCasts": 17070,
+      "operatorRounds": 216,
+      "avgPlaceablePredictability": 24.4,
+      "maps": [
+        "haven",
+        "split",
+        "lotus",
+        "ascent",
+        "bind",
+        "icebox",
+        "pearl",
+        "corrode",
+        "breeze",
+        "sunset",
+        "abyss",
+        "fracture"
+      ]
+    },
+    {
+      "teamId": "55261",
+      "name": ":3",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 62,
+      "roundsPlayed": 1282,
+      "totalCasts": 17579,
+      "operatorRounds": 171,
+      "avgPlaceablePredictability": 26.1,
+      "maps": [
+        "ascent",
+        "haven",
+        "icebox",
+        "pearl",
+        "lotus",
+        "split",
+        "bind",
+        "corrode",
+        "sunset",
+        "abyss",
+        "summit"
+      ]
+    },
+    {
+      "teamId": "55796",
+      "name": "SEN Otters",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 54,
+      "roundsPlayed": 1183,
+      "totalCasts": 15542,
+      "operatorRounds": 202,
+      "avgPlaceablePredictability": 25.4,
+      "maps": [
+        "haven",
+        "ascent",
+        "corrode",
+        "lotus",
+        "pearl",
+        "split",
+        "bind",
+        "abyss",
+        "breeze",
+        "fracture",
+        "summit"
+      ]
+    },
+    {
+      "teamId": "3427",
+      "name": "Shopify Rebellion Gold",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 52,
+      "roundsPlayed": 1077,
+      "totalCasts": 16178,
+      "operatorRounds": 218,
+      "avgPlaceablePredictability": 25.8,
+      "maps": [
+        "haven",
+        "lotus",
+        "ascent",
+        "sunset",
+        "corrode",
+        "pearl",
+        "icebox",
+        "abyss",
+        "split",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "55259",
+      "name": "100 Thieves GC",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 52,
+      "roundsPlayed": 1078,
+      "totalCasts": 15407,
+      "operatorRounds": 189,
+      "avgPlaceablePredictability": 28.8,
+      "maps": [
+        "haven",
+        "ascent",
+        "icebox",
+        "bind",
+        "corrode",
+        "split",
+        "pearl",
+        "sunset",
+        "breeze",
+        "abyss",
+        "lotus"
+      ]
+    },
+    {
+      "teamId": "55262",
+      "name": "Teevee",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 49,
+      "roundsPlayed": 1044,
+      "totalCasts": 14269,
+      "operatorRounds": 123,
+      "avgPlaceablePredictability": 31.3,
+      "maps": [
+        "haven",
+        "ascent",
+        "lotus",
+        "split",
+        "bind",
+        "icebox",
+        "corrode",
+        "abyss",
+        "pearl",
+        "fracture"
+      ]
+    },
+    {
+      "teamId": "53435",
+      "name": "YFP X",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 40,
+      "roundsPlayed": 831,
+      "totalCasts": 12478,
+      "operatorRounds": 114,
+      "avgPlaceablePredictability": 21.6,
+      "maps": [
+        "lotus",
+        "sunset",
+        "ascent",
+        "haven",
+        "corrode",
+        "icebox",
+        "pearl",
+        "abyss",
+        "bind"
+      ]
+    },
+    {
+      "teamId": "55260",
+      "name": "Kiri Magenta",
+      "circuit": "Game Changers NA",
+      "isCloud9": false,
+      "gamesPlayed": 33,
+      "roundsPlayed": 690,
+      "totalCasts": 8369,
+      "operatorRounds": 104,
+      "avgPlaceablePredictability": 29.6,
+      "maps": [
+        "haven",
+        "corrode",
+        "bind",
+        "sunset",
+        "lotus",
+        "ascent",
+        "abyss",
+        "icebox"
+      ]
+    },
+    {
+      "teamId": "94",
+      "name": "Fnatic",
+      "circuit": "VALORANT Masters",
+      "isCloud9": false,
+      "gamesPlayed": 19,
+      "roundsPlayed": 419,
+      "totalCasts": 6550,
+      "operatorRounds": 87,
+      "avgPlaceablePredictability": 34.3,
+      "maps": [
+        "lotus",
+        "split",
+        "sunset",
+        "ascent",
+        "icebox",
+        "haven",
+        "pearl"
+      ]
+    },
+    {
+      "teamId": "53322",
+      "name": "WOLVES ESPORTS",
+      "circuit": "VALORANT Masters",
+      "isCloud9": false,
+      "gamesPlayed": 16,
+      "roundsPlayed": 349,
+      "totalCasts": 6319,
+      "operatorRounds": 32,
+      "avgPlaceablePredictability": 26.9,
+      "maps": [
+        "split",
+        "lotus",
+        "ascent",
+        "icebox",
+        "pearl",
+        "sunset"
+      ]
+    },
+    {
+      "teamId": "917",
+      "name": "Paper Rex",
+      "circuit": "VALORANT Masters",
+      "isCloud9": false,
+      "gamesPlayed": 15,
+      "roundsPlayed": 347,
+      "totalCasts": 5608,
+      "operatorRounds": 48,
+      "avgPlaceablePredictability": 27.6,
+      "maps": [
+        "lotus",
+        "split",
+        "sunset",
+        "pearl",
+        "icebox",
+        "ascent"
+      ]
+    },
+    {
+      "teamId": "404",
+      "name": "Gen.G",
+      "circuit": "VALORANT Masters",
+      "isCloud9": false,
+      "gamesPlayed": 10,
+      "roundsPlayed": 215,
+      "totalCasts": 3084,
+      "operatorRounds": 54,
+      "avgPlaceablePredictability": 24.3,
+      "maps": [
+        "sunset",
+        "haven",
+        "split",
+        "lotus",
+        "icebox"
+      ]
+    }
+  ],
+  "maps": [
+    "abyss",
+    "ascent",
+    "bind",
+    "breeze",
+    "corrode",
+    "fracture",
+    "haven",
+    "icebox",
+    "lotus",
+    "pearl",
+    "split",
+    "summit",
+    "sunset"
+  ]
+}

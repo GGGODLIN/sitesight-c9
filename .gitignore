@@ -1,0 +1,32 @@
+# Sky's The Limit 2026 hackathon data: licensed, must NEVER be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+raw_data/
+
+# Dependencies & builds
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local scratch & OS
+.scratch/
+.DS_Store
+*.log
+.env
+.env.*
+
+# JetBrains user-specific state (keep shared .idea/ runConfigurations, inspectionProfiles, vcs.xml, modules.xml)
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/httpRequests/
+.idea/dataSources.local.xml
