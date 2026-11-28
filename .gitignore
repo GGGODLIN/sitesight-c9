@@ -31,3 +31,4 @@ __pycache__/
 .idea/tasks.xml
 .idea/httpRequests/
 .idea/dataSources.local.xml
+.vercel
