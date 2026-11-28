@@ -1,7 +1,7 @@
 # SiteSight — Cloud9 VALORANT Tactical Scouting, 3D Utility Placement & Operator Profiler
 
 > **Category 1 (VAL/GC) Submission** for [Cloud9 × JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com/)  
-> **Live Demo:** [https://sitesight-c9.vercel.app](https://sitesight-c9.vercel.app)  
+> **Live Demo:** [https://sitesight-c9.vercel.app](https://sitesight-c9.vercel.app) · **Demo Video (50s):** [https://youtu.be/pg6iu7GjaZ8](https://youtu.be/pg6iu7GjaZ8)  
 > Also eligible for **Bonus Prize: Best AI-Powered Workflow Story** — see [`AI_SHOWCASE.md`](./AI_SHOWCASE.md).
 
 SiteSight turns **329 official pro VALORANT series** (VCT Americas, VALORANT Masters, Game Changers NA, and Game Changers Championship — 2025 & 2026 seasons; **369,018 ability casts** and **3,899 Operator rounds**) from **GRID Esports Telemetry + 3D Ability Spatial Supplements** into a visual, coach-ready pre-match scouting workstation — built in **JetBrains WebStorm**.
